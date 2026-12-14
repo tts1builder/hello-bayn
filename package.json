@@ -1,0 +1,13 @@
+{
+  "name": "@bayn-examples/hello-bayn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal reference HTTP application for Bayn Phase 4 First Real Deployment verification",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
